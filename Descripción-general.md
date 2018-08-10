@@ -17,5 +17,11 @@ Pero claro, lo que nos gusta es complicarnos la vida, así que no puede quedarse
 
 Por lo tanto hay que añadir una parte de control que nos permita:
 
-Seleccionar fácilmente (pulsadores Up/Down) el efecto que queremos.
-Guardar presets de cada efecto, es decir, poder guardar -y recuperar, evidentemente- los valores de los potenciómetros que queremos en cada momento. Obviamente, nos tendremos que olvidar de los potenciómetros y emularlos de alguna otra forma.
+* Seleccionar fácilmente (pulsadores Up/Down) el efecto que queremos. Habrá que sustituir los interruptores por un par de pulsadores de pie, y un circuito que genere secuencialmente las combinaciones necesarias para cada programa/efecto.
+* Guardar los presets de cada efecto, es decir, poder guardar -y recuperar, evidentemente- los valores de los potenciómetros -que modulan el funcionamiento de los efectos- que queremos en cada momento. Obviamente, nos tendremos que olvidar de los potenciómetros y emularlos de alguna otra forma.
+* Poder controlar el nivel de señal a la entrada del FV-1 y a su salida. También deberíamos poder guardar los ajustes de estos niveles junto con los otros presets y recuperarlos a nuestro gusto.
+* Poder controlar el nivel de mezcla dry/wet de la señal. La señal "dry" es la señal original, sin procesar. La señar "wet" es la señal una vez procesada y modificada por el DSP. En muchos efectos interesa usar una señal que combine ambos tipos de señal (ni sólo la señal modificada, ni la original, sino una mezcla de ambas). Además de controlar el nivel de mezcla, éste deberá poder ser guardado y recuperado como un preset más.
+* Poder ver en todo momento lo que estamos haciendo y el efecto que estamos usando, lo cual implica tener una pantalla que nos dé toda la información necesaria.
+* Ya puestos a pedir, nos gustaría poder modificar fácilmente el contenido de la memoria externa del FV-1 para experimentar con nuevos efectos, poder guardar en una tarjeta de memoria nuestros presets y/o programas, etc...
+
+Para todo lo anterior necesitaremos un circuito basado en microcontrolador. Arduino sería la primera opción en la que pensar, dado lo sencillo de su programación. Sin embargo, con todos los requisitos que nos hemos puesto es posible que un Arduino se nos quede pequeño (por líneas de entrada, por potencia de procesamiento, por cantidad de memoria, etc...), y por lo tanto dejaremos esta decisión abierta por el momento, hasta que tengamos claro todo lo que necesitamos. Sea cual sea la solución adoptada (Arduino, ESP, STM32, PIC ...) tendrá que ser algo accesible a un aficionado (nada de soluciones profesionales).
