@@ -4,7 +4,7 @@
 + [01.-Descripción general](https://github.com/jmmarino2/spinnaker/wiki/01.-Descripci%C3%B3n-general)
 + * [01.01.-Diagrama de bloques](https://github.com/jmmarino2/spinnaker/wiki/01.01.-Diagrama-de-bloques)
 + * [01.02.-Procesamiento de señal](https://github.com/jmmarino2/spinnaker/wiki/01.02.-Alimentaci%C3%B3n)
-+ * * [01.02.01.-Buffer de entrada](https://github.com/jmmarino2/spinnaker/wiki/01.02.01.-Circuito-de-protecci%C3%B3n-de-bater%C3%ADas)
++ * * [01.02.01.-Buffer de entrada](hhttps://github.com/jmmarino2/spinnaker/wiki/01.02.01.-Buffer-de-entrada)
 + * * [01.02.02.-Control de volumen de entrada](https://github.com/jmmarino2/spinnaker/wiki/01.02.01.-Circuito-de-protecci%C3%B3n-de-bater%C3%ADas)
 + * * [01.02.03.-Control de volumen de salida](https://github.com/jmmarino2/spinnaker/wiki/01.02.01.-Circuito-de-protecci%C3%B3n-de-bater%C3%ADas)
 + * * [01.02.04.-Control de mezcla dry/wet](https://github.com/jmmarino2/spinnaker/wiki/01.02.01.-Circuito-de-protecci%C3%B3n-de-bater%C3%ADas)
