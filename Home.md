@@ -3,7 +3,7 @@ Los pedales analógicos tienen su encanto, lo sé, pero vamos a diseñar un peda
 
 El corazón del circuito de audio será el integrado FV-1 fabricado por Spin Semiconductor, de ahí el nombre del proyecto:
 
-S P I N N A C K E R
+S P I N N A K E R
 
 Esperamos(*) que os guste.
 
