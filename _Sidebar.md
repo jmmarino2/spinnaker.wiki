@@ -1,7 +1,7 @@
 + [Home](https://github.com/jmmarino2/spinnaker/wiki)
 
 ***
-+ [01.-Descripción general](https://github.com/jmmarino2/spinnaker/wiki/01.--Descripci%C3%B3n-general)
++ [01.-Descripción general](https://github.com/jmmarino2/spinnaker/wiki/01.-Descripci%C3%B3n-general)
 + * [01.01.-Diagrama de bloques](https://github.com/jmmarino2/spinnaker/wiki/01.01.-Chasis)
 + * [01.02.-Procesamiento de señal](https://github.com/jmmarino2/spinnaker/wiki/01.02.-Alimentaci%C3%B3n)
 + * * [01.02.01.-Buffer de entrada](https://github.com/jmmarino2/spinnaker/wiki/01.02.01.-Circuito-de-protecci%C3%B3n-de-bater%C3%ADas)
